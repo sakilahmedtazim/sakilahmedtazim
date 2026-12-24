@@ -1,0 +1,13 @@
+সেটআপ নির্দেশনা
+
+১. ZIP ফাইলটি Extract করুন।
+২. github.com/sakilahmedtazim/sakilahmedtazim খুলুন।
+৩. Add file > Upload files চাপুন। Extract করা ফোল্ডারের ভেতরের সব ফাইল ও projects ফোল্ডার টেনে দিন, তারপর Commit changes চাপুন।
+৪. আপনার ছবি photo.jpg নামে আপলোড করুন।
+৫. .github/workflows/projects.yml ফাইলটি repository-তে আছে কি না দেখুন। না থাকলে Add file > Create new file চাপুন, নাম দিন .github/workflows/projects.yml এবং ফাইলের লেখা paste করুন।
+৬. Actions > Update project cards > Run workflow চাপুন।
+৭. সবুজ টিক এলে প্রোফাইলে গিয়ে Ctrl + F5 চাপুন।
+
+নিজের তথ্য
+- CONTACT.md ও README.md-এর YOUR_ লেখা জায়গায় নিজের তথ্য দিন। যেটা নেই সেই লাইন মুছে দিন।
+- projects.json-এ নিজের কাজের নাম, বর্ণনা ও লিংক দিন।

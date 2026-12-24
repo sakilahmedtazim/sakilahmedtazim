@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="260" height="52" viewBox="0 0 260 52" role="img" aria-label="আমার কাজ"><style>.i{animation:i 2.4s ease-in-out infinite alternate}@keyframes i{from{opacity:.55}}@media (prefers-reduced-motion:reduce){.i{animation:none}}</style>
+<rect x="2" y="2" width="256" height="48" rx="24" fill="#08231a" stroke="#14704f"/>
+<g class="i" transform="translate(66,13)"><path d="M3 10h18v10H3zM3 10l1-5 17-2 .5 3.5zM8 4.5l3 4M14 4l3 3.5" fill="none" stroke="#34d399" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="150" y="34" text-anchor="middle" font-family="'Hind Siliguri','Noto Sans Bengali',Vrinda,sans-serif" font-size="20" font-weight="700" fill="#d1fae5">আমার কাজ</text>
+</svg>

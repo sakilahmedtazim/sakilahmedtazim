@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="260" height="56" viewBox="0 0 260 56" role="img" aria-label="যোগাযোগ করুন">
+<style>.r{stroke-dasharray:25 75;animation:r 3s linear infinite}@keyframes r{to{stroke-dashoffset:-100}}@media (prefers-reduced-motion:reduce){.r{animation:none}}</style>
+<rect x="3" y="3" width="254" height="50" rx="25" fill="#047857"/>
+<rect class="r" x="3" y="3" width="254" height="50" rx="25" pathLength="100" fill="none" stroke="#d1fae5" stroke-width="2"/>
+<g transform="translate(46,16)"><path d="M3 6h18v13H3zM3 6l9 7 9-7" fill="none" stroke="#ffffff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></g><text x="142" y="35" text-anchor="middle" font-family="'Hind Siliguri','Noto Sans Bengali',Vrinda,sans-serif" font-size="19" font-weight="700" fill="#ffffff">যোগাযোগ করুন</text>
+</svg>

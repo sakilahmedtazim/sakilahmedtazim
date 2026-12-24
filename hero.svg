@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="850" height="380" viewBox="0 0 850 380" role="img" aria-label="শাকিল আহমেদ তাজিম">
+<style>text{font-family:'Hind Siliguri','Noto Sans Bengali',Vrinda,'Segoe UI',sans-serif}.s{transform-origin:170px 190px;animation:s 12s linear infinite}.r{animation-duration:26s;animation-direction:reverse}@keyframes s{to{transform:rotate(360deg)}}.in{animation:in 1s ease-out both}@keyframes in{from{opacity:0;transform:translateY(14px)}}.g{animation:g 4s ease-in-out infinite alternate}@keyframes g{from{opacity:.35}}@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#03140f"/><stop offset=".55" stop-color="#072f22"/><stop offset="1" stop-color="#03140f"/></linearGradient><radialGradient id="w"><stop offset="0" stop-color="#34d399" stop-opacity=".35"/><stop offset="1" stop-color="#34d399" stop-opacity="0"/></radialGradient><clipPath id="c"><circle cx="170" cy="190" r="108"/></clipPath></defs>
+<rect x="1" y="1" width="848" height="378" rx="22" fill="url(#bg)" stroke="#14704f"/>
+<circle class="g" cx="170" cy="190" r="168" fill="url(#w)"/>
+<circle cx="170" cy="190" r="108" fill="#08231a"/><text x="170" y="202" text-anchor="middle" font-size="34" fill="#34d399">ছবি</text>
+<circle cx="170" cy="190" r="109" fill="none" stroke="#d1fae5" stroke-width="2"/>
+<circle class="s" cx="170" cy="190" r="121" fill="none" stroke="#34d399" stroke-width="5" stroke-linecap="round" stroke-dasharray="170 83"/>
+<circle class="s r" cx="170" cy="190" r="134" fill="none" stroke="#0f9f6e" stroke-width="2" stroke-dasharray="3 12"/>
+<g class="in"><text x="340" y="88" font-size="16" fill="#93b8a9">আসসালামু আলাইকুম, আমি</text></g>
+<g class="in" style="animation-delay:.25s"><text x="338" y="146" font-size="40" font-weight="700" fill="#6ee7b7">শাকিল আহমেদ তাজিম</text><rect x="340" y="168" width="90" height="4" rx="2" fill="#34d399"/></g>
+<g class="in" style="animation-delay:0.5s"><path d="M346 206l6 6-6 6-6-6z" fill="#34d399"/><text x="366" y="218" font-size="19" fill="#f0fdf7">সাবেক অভিনয়শিল্পী ও পরিচালক</text></g><g class="in" style="animation-delay:0.75s"><path d="M346 242l6 6-6 6-6-6z" fill="#34d399"/><text x="366" y="254" font-size="19" fill="#f0fdf7">অনলাইন অ্যাক্টিভিস্ট</text></g><g class="in" style="animation-delay:1.0s"><path d="M346 278l6 6-6 6-6-6z" fill="#34d399"/><text x="366" y="290" font-size="19" fill="#f0fdf7">মোটিভেশনাল স্পিকার</text></g><g class="in" style="animation-delay:1.25s"><path d="M346 314l6 6-6 6-6-6z" fill="#34d399"/><text x="366" y="326" font-size="19" fill="#f0fdf7">ওয়েবসাইট ও অ্যাপ ডেভেলপার</text></g>
+</svg>

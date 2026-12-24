@@ -1,0 +1,14 @@
+[
+  {
+    "name": "আমার কাজ ১",
+    "description": "এই কাজটি সম্পর্কে এক বা দুই লাইনে লিখুন।",
+    "tech": "ভিডিও",
+    "link": "https://github.com/sakilahmedtazim"
+  },
+  {
+    "name": "আমার কাজ ২",
+    "description": "এই কাজটি সম্পর্কে এক বা দুই লাইনে লিখুন।",
+    "tech": "বক্তব্য",
+    "link": "https://github.com/sakilahmedtazim"
+  }
+]
