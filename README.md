@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./logo.png" alt="লোগো" width="140" />
+  <img width="100%" src="./logo.png" alt="শাকিল আহমেদ তাজিম" />
 </p>
 
 <p align="center">
